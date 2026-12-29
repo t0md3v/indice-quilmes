@@ -24,3 +24,8 @@ iframe {
   -webkit-transform-origin: 0 0;
   transform-origin: 0 0;
 }
+
+h3 {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 1.5em
+}
