@@ -18,14 +18,26 @@
 /* ADDITIONAL STYLES
 /*******************************************/
 
+.iframe-wrap {
+  height: 450px; /* 150px × 3 */
+}
+
+iframe {
+  display: block;
+  transform: scale(3);
+  transform-origin: top left;
+}
+
+h3 {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 1.5em;
+}
+
+/*
 iframe {
   -webkit-transform: scale(3.0);
   transform: scale(3.0);
   -webkit-transform-origin: 0 0;
   transform-origin: 0 0;
 }
-
-h3 {
-  font-family: 'Source Sans Pro', sans-serif;
-  font-size: 1.5em
-}
+*/
