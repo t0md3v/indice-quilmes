@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+    	<meta charset="utf-8">
+    	<meta name="description" content="This is where your description goes">
+    	<meta name="keywords" content="one, two, three">
+		<!-- <meta http-equiv="refresh" content="15"> -->
+
+		<title>Indice Quilmes</title>
+
+		<!-- external CSS link -->
+		<link rel="stylesheet" href="css/normalize.css">
+		<link rel="stylesheet" href="css/style.css">
+		<link href='https://fonts.googleapis.com/css?family=Source+Sans+Pro' rel='stylesheet' type='text/css'>
+	</head>
+	<body>
+	<!--	Switched to published google sheets
+		<h1>Quilmes 1L</h1>
+			<p>Latest price: <strong id="price">loading…</strong></p>
+			<p><small id="time"></small></p> 
+			-->
+
+	<iframe align="center" id="myframe" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSbjLRKflnZ618QilUCCt_aUONiJsU7xJZyH9mTRs09-DK3hsizHcvHuPQjbiZld72n3gW6qcwgww5y/pubhtml?gid=48027613&single=true&amp;widget=false&amp;headers=false&amp;rm=minimal&amp;chrome=false" height="555 px" frameborder="0"></iframe>
+
+	<br>
+	<br>
+	<div>
+		<h3>Less than 1, relatively cheaper
+			
+		</h3>
+		<h3>Between 1 and 2, average</h3>
+		<h3>
+			Greater than 2, relatively expensive
+		</h3>
+	</div>
+
+	<script>
+
+		function refreshIframe() {
+    		const iframe = document.getElementById('myframe');
+    		iframe.src = iframe.src;  // Reload iframe by resetting its src
+  		}
+
+  		setInterval(refreshIframe, 300000);  // 300,000 ms = 5m
+
+
+	</script>
+		<script type="text/javascript" src="js/main.js"></script>
+	</body>
+</html>
