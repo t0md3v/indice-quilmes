@@ -5,7 +5,7 @@
           document.frames["frameNameHere"].location.reload();
      } **/
 // Interval is 5 sec 
-
+/*
 fetch("https://www.cotodigital.com.ar/sitios/cdigi/productos/00238214?idSucursal=200")
   .then(r => r.text())
   .then(html => {
@@ -22,3 +22,4 @@ fetch("https://www.cotodigital.com.ar/sitios/cdigi/productos/00238214?idSucursal
     document.getElementById("price").textContent = "N/A";
   });
 
+ */
