@@ -51,13 +51,4 @@ h3 {
     font-size: 36px;
   }
 
-  .iframe-wrap {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-  }
-
-  .iframe-wrap iframe {
-    margin-left: 0;
-  }
 }
