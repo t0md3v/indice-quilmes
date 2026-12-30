@@ -25,7 +25,7 @@ body {
 
 .iframe-wrap {
   width: 300px;
-  height: 450px; /* reserves space for the 150px iframe scaled 3× */
+  height: 375px; /* reserves space for the 150px iframe scaled 2.5× */
   margin: 0 auto;
 }
 
@@ -34,7 +34,7 @@ body {
   width: 300px;
   height: 150px;
   border: 0;
-  transform: scale(3);
+  transform: scale(2.5);
   transform-origin: top center;
   margin-left: 30%;
 }
