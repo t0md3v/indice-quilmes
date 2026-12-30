@@ -20,17 +20,23 @@
 
 .iframe-wrap {
   height: 450px; /* 150px × 3 */
+  display: flex;
+  justify-content: center;
 }
 
 iframe {
   display: block;
   transform: scale(3);
-  transform-origin: top left;
+  transform-origin: top center;
 }
 
 h3 {
   font-family: 'Source Sans Pro', sans-serif;
   font-size: 1.5em;
+}
+
+body {
+  text-align: center;
 }
 
 /*
